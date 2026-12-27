@@ -158,4 +158,4 @@
 - [x] Sprachwechsel, mobile Darstellung, Fehlerfall und tatsächliche Wiedergabe aller drei Originalfilme lokal im Browser geprüft; neun Tests erfolgreich.
 - [x] Konkrete Desktop-/Handy-Einbindung gezeigt und am 27. Dezember 2026 mit „Ja, so veröffentlichen“ freigegeben.
 - [x] Film-Release veröffentlicht; anonyme HTTP-206-Teilabrufe, tatsächliche öffentliche Wiedergabe und Vorspulen aller drei Originalfilme erfolgreich geprüft.
-- [ ] Nach Freigabe veröffentlichen und öffentliche Video-/Seiten-Erreichbarkeit prüfen.
+- [x] Filmsektion auf martin-field.org veröffentlicht; alle drei Sprachfassungen direkt auf der Live-Seite abgespielt, Vorspulen geprüft und Player-Assets, Untertitel und PDFs öffentlich mit HTTP 200 bestätigt.
