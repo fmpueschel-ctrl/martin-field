@@ -1,4 +1,12 @@
-# BRIAN – Filmversion 21
+# BRIAN – Film und Sicherung
+
+## Aktueller Stand: V21.2
+
+Seit 27. Dezember 2026 ist V21.2 in Deutsch, Englisch und Mandarin auf der bestehenden Hauptwebsite veröffentlicht. Die Filme liegen im Release `brian-v21-2`; V21 bleibt unverändert im Release `brian-v21` als Rückfallmöglichkeit erhalten. Die neuen Web-Assets liegen unter `assets/brian-v21-2/`, das Player-Skript verwendet `?v=v21.2`. Andere Website-Inhalte, PDFs, Gestaltung und Chat-App wurden nicht geändert.
+
+Beide korrigierten Szenen (09:16–09:27,52 und 15:24,52–15:34,28) wurden in allen drei öffentlich abgespielten Sprachfassungen bei normaler Geschwindigkeit auf Desktop und in einer Pixel-7-Smartphone-Emulation geprüft. Kapitel und Untertitel bei 46:22 funktionieren. Kein physisches Smartphone oder Safari wurde gesondert getestet. Vollständige anonyme Downloads aller drei neuen Filme entsprechen den geprüften V21.2-Ergebnissen. Audio, eingebettete Untertitel und sämtliche Kapitel sind gegenüber V21 unverändert; nur die vorgesehenen 532 Bildpakete pro Film wurden ausgetauscht, ohne zusätzliche Neucodierung.
+
+Eine lokale Windows-Sicherung erfolgt nicht automatisch. Dafür müssen die drei vollständigen V21.2-MP4-Dateien aus dem Release heruntergeladen werden (zusammen rund 1,6 GB). Das kleine Updatepaket allein ist keine komplette Filmsicherung. Private Update-Unterlagen bleiben außerhalb des Repositorys.
 
 ## Ort auf der Website
 
@@ -6,7 +14,7 @@ Die Filme stehen unmittelbar beim BRIAN-Werk auf `https://martin-field.org/philo
 
 Ein nativer HTML5-Videoplayer startet nur nach bewusstem Play. Die Sprachbuttons wählen Deutsch, English oder Mandarin / 中文. Beim Wechsel pausiert der Film; die bisherige Position wird nach dem Laden der neuen Fassung übernommen. Untertitel sind im nativen Player auswählbar. Ohne JavaScript bleibt der deutsche Player nutzbar; alle Fassungen sind zusätzlich direkt verlinkt.
 
-## Originaldateien
+## Rückfallversion V21: Originaldateien
 
 | Datei | Bytes | Laufzeit | Bild und Ton |
 |---|---:|---|---|

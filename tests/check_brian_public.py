@@ -129,6 +129,7 @@ def main():
                         # Verify the updated primary subtitle track is active at 46:22.
                         tracks = player.locator('track[kind="subtitles"]')
                         tracks.first.evaluate('(element) => element.track.mode="showing"')
+                        page.wait_for_function('document.querySelector("#brian-film-player track[kind=subtitles]").readyState === 2', timeout=30000)
                         player.evaluate('(v) => { v.pause(); v.currentTime=2782; }')
                         page.wait_for_function('!document.getElementById("brian-film-player").seeking', timeout=60000)
                         player.evaluate('(v) => v.play()')

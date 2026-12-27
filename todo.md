@@ -159,3 +159,12 @@
 - [x] Konkrete Desktop-/Handy-Einbindung gezeigt und am 27. Dezember 2026 mit „Ja, so veröffentlichen“ freigegeben.
 - [x] Film-Release veröffentlicht; anonyme HTTP-206-Teilabrufe, tatsächliche öffentliche Wiedergabe und Vorspulen aller drei Originalfilme erfolgreich geprüft.
 - [x] Filmsektion auf martin-field.org veröffentlicht; alle drei Sprachfassungen direkt auf der Live-Seite abgespielt, Vorspulen geprüft und Player-Assets, Untertitel und PDFs öffentlich mit HTTP 200 bestätigt.
+
+## BRIAN V21.2 (27. Dezember 2026)
+
+- [x] Ausschließlich das neue V21.2-Paket verwendet; alle drei V21-Originale kompatibel und als Rückfallmöglichkeit erhalten.
+- [x] Drei V21.2-Filme ohne zusätzliche Neucodierung erzeugt; zwölf Paket-Prüfsummen und vollständige anonyme öffentliche Film-Downloads verifiziert.
+- [x] Audio, eingebettete Untertitel und zwölf Kapitel unverändert nachgewiesen; nur die 532 vorgesehenen Bildpakete je Sprache ersetzt.
+- [x] Bestehenden Player gezielt auf V21.2 umgestellt; neue versionierte Asset-Adressen und JavaScript-Cache-Schlüssel veröffentlicht.
+- [x] Beide Szenenübergänge sowie Kapitel und Untertitel bei 46:22 in allen drei öffentlichen Sprachfassungen auf Desktop und Smartphone-Emulation erfolgreich geprüft.
+- [x] Lokale Windows-Sicherung erfolgt nur durch Download der vollständigen drei Filme; Downloadlinks bereitgestellt. Andere Website-Inhalte und Chat-App unverändert.
