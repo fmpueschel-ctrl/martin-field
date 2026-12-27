@@ -7,25 +7,32 @@
     const start = document.getElementById('brian-film-start');
     if (!player || !status || !buttons.length) return;
 
-    const release = 'https://github.com/fmpueschel-ctrl/martin-field/releases/download/brian-v21/';
+    const release = 'https://github.com/fmpueschel-ctrl/martin-field/releases/download/brian-v21-2/';
     const films = {
         de: {
             label: 'Deutsch',
-            file: 'BRIAN_V21_Deutsch_1080p.mp4',
+            file: 'BRIAN_V21_2_Deutsch_1080p.mp4',
             tracks: [
-                { file: 'de-de.vtt', language: 'de', label: 'Deutsch' },
+                { file: 'BRIAN_V21_de.vtt', language: 'de', label: 'Deutsch' },
+                { file: 'BRIAN_V21_de_chapters.vtt', language: 'de', label: 'Kapitel', kind: 'chapters' },
                 { file: 'de-zh.vtt', language: 'zh', label: '中文' }
             ]
         },
         en: {
             label: 'English',
-            file: 'BRIAN_V21_English_1080p.mp4',
-            tracks: [{ file: 'en-en.vtt', language: 'en', label: 'English' }]
+            file: 'BRIAN_V21_2_English_1080p.mp4',
+            tracks: [
+                { file: 'BRIAN_V21_en.vtt', language: 'en', label: 'English' },
+                { file: 'BRIAN_V21_en_chapters.vtt', language: 'en', label: 'Chapters', kind: 'chapters' }
+            ]
         },
         zh: {
             label: 'Mandarin / 中文',
-            file: 'BRIAN_V21_Mandarin_1080p.mp4',
-            tracks: [{ file: 'zh-zh.vtt', language: 'zh', label: '中文' }]
+            file: 'BRIAN_V21_2_Mandarin_1080p.mp4',
+            tracks: [
+                { file: 'BRIAN_V21_zh-Hans.vtt', language: 'zh-Hans', label: '简体中文' },
+                { file: 'BRIAN_V21_zh-Hans_chapters.vtt', language: 'zh-Hans', label: '章节', kind: 'chapters' }
+            ]
         }
     };
 
@@ -87,8 +94,10 @@
             player.querySelectorAll('track').forEach(track => track.remove());
             film.tracks.forEach(subtitle => {
                 const track = document.createElement('track');
-                track.kind = 'subtitles';
-                track.src = `assets/brian-v21/${subtitle.file}`;
+                track.kind = subtitle.kind || 'subtitles';
+                track.src = subtitle.file === 'de-zh.vtt'
+                    ? 'assets/brian-v21/de-zh.vtt'
+                    : `assets/brian-v21-2/${subtitle.file}`;
                 track.srclang = subtitle.language;
                 track.label = subtitle.label;
                 player.appendChild(track);

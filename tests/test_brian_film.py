@@ -1,4 +1,4 @@
-"""BRIAN V21 regression tests. Run: python3 tests/test_brian_film.py
+"""BRIAN V21.2 regression tests. Run: python3 tests/test_brian_film.py
 
 Install test tools once: pip install playwright && python3 -m playwright install chromium
 Optional actual-media tests: BRIAN_MEDIA_DIR=/path/to/original/videos python3 tests/test_brian_film.py
@@ -19,11 +19,11 @@ from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parents[1]
 MEDIA = Path(os.environ['BRIAN_MEDIA_DIR']).resolve() if os.environ.get('BRIAN_MEDIA_DIR') else None
-RELEASE = 'https://github.com/fmpueschel-ctrl/martin-field/releases/download/brian-v21/'
+RELEASE = 'https://github.com/fmpueschel-ctrl/martin-field/releases/download/brian-v21-2/'
 FILES = {
-    'de': 'BRIAN_V21_Deutsch_1080p.mp4',
-    'en': 'BRIAN_V21_English_1080p.mp4',
-    'zh': 'BRIAN_V21_Mandarin_1080p.mp4',
+    'de': 'BRIAN_V21_2_Deutsch_1080p.mp4',
+    'en': 'BRIAN_V21_2_English_1080p.mp4',
+    'zh': 'BRIAN_V21_2_Mandarin_1080p.mp4',
 }
 
 
@@ -138,7 +138,7 @@ class BrianFilmTests(unittest.TestCase):
         self.assertIsNone(self.player.get_attribute('autoplay'))
         self.assertEqual(self.player.get_attribute('preload'), 'none')
         self.assertEqual(self.player.get_attribute('src'), RELEASE + FILES['de'])
-        self.assertEqual(self.player.locator('track').count(), 2)
+        self.assertEqual(self.player.locator('track').count(), 3)
         for filename in ('BRIAN.pdf', 'BRIAN_English.pdf', 'BRIAN_Chinese.pdf'):
             self.assertEqual(self.page.locator(f'a[href="{filename}"]').count(), 1)
             self.assertTrue((ROOT / filename).is_file())
@@ -154,7 +154,7 @@ class BrianFilmTests(unittest.TestCase):
         self.assertTrue(self.page.locator('#brian-film-start').is_visible())
 
     def test_03_languages_and_subtitles(self):
-        expected_tracks = {'en': ['en'], 'zh': ['zh'], 'de': ['de', 'zh']}
+        expected_tracks = {'en': ['en', 'en'], 'zh': ['zh-Hans', 'zh-Hans'], 'de': ['de', 'de', 'zh']}
         for language in ('en', 'zh', 'de'):
             self.select(language)
             self.assertEqual(self.player.get_attribute('src'), RELEASE + FILES[language])
@@ -228,6 +228,14 @@ class BrianFilmTests(unittest.TestCase):
         self.page.wait_for_function("document.getElementById('brian-film-player').currentTime >= 120", timeout=25000)
         self.assertLess(self.player.evaluate('(video) => video.currentTime'), 125)
         self.player.evaluate('(video) => video.pause()')
+
+    def test_10_native_volume_mute_and_fullscreen(self):
+        self.player.evaluate('(v) => { v.volume=0.4; v.muted=true; }')
+        self.assertAlmostEqual(self.player.evaluate('(v) => v.volume'), 0.4)
+        self.assertTrue(self.player.evaluate('(v) => v.muted'))
+        self.player.evaluate('(v) => v.requestFullscreen()')
+        self.assertTrue(self.page.evaluate('document.fullscreenElement === document.getElementById("brian-film-player")'))
+        self.page.evaluate('document.exitFullscreen()')
 
 
 if __name__ == '__main__':
