@@ -269,11 +269,86 @@
             text-decoration: none;
         }
         
+        /* BRIAN film — native controls, no automatic playback */
+        .brian-film {
+            margin-top: 2rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid var(--border);
+            scroll-margin-top: 8rem;
+        }
+
+        .brian-film h3 { font-size: 1.5rem; margin-bottom: 0.25rem; }
+        .film-meta, .film-note, .film-status { color: #b8b8b8; font-size: 0.9rem; }
+        .film-languages { display: flex; flex-wrap: wrap; gap: 0.65rem; margin: 1rem 0; }
+        .film-language {
+            padding: 0.65rem 1rem;
+            border: 1px solid #626262;
+            border-radius: 8px;
+            color: var(--text-primary);
+            background: transparent;
+            font: inherit;
+            cursor: pointer;
+        }
+        .film-language[aria-pressed="true"] { background: #284fa3; border-color: #7aa4ff; }
+        .film-language:hover { border-color: #b8cfff; }
+        .film-language:focus-visible, .film-links a:focus-visible {
+            outline: 3px solid #c4b5fd;
+            outline-offset: 4px;
+        }
+        .film-stage { position: relative; }
+        .film-start {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            display: grid;
+            place-items: center;
+            overflow: hidden;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            background: #000;
+            color: #fff;
+            font: inherit;
+            cursor: pointer;
+        }
+        .film-start[hidden] { display: none; }
+        .film-start img { position: absolute; width: 100%; height: 100%; object-fit: cover; }
+        .film-start span {
+            position: relative;
+            padding: 0.9rem 1.5rem;
+            border: 1px solid #b8cfff;
+            border-radius: 999px;
+            background: rgba(10, 10, 10, 0.85);
+            font-weight: 600;
+        }
+        .film-start:focus-visible { outline: 3px solid #c4b5fd; outline-offset: 4px; }
+        .film-player {
+            display: block;
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            height: auto;
+            background: #000;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+        }
+        .film-status { margin-top: 0.65rem; min-height: 1.7em; }
+        .film-note { margin-top: 0.75rem; }
+        .film-links { margin: 0.5rem 0 1rem; }
+        .film-links summary { cursor: pointer; color: #b8cfff; }
+        .film-links ul { padding-left: 1.25rem; margin-top: 0.5rem; }
+        .film-links a { color: #b8cfff; }
+
         /* Responsive */
         @media (max-width: 768px) {
             .key-topics {
                 grid-template-columns: 1fr;
             }
+        }
+        @media (max-width: 480px) {
+            .container { padding: 1rem; }
+            .work-content { padding: 1.25rem; }
+            .film-language { flex: 1 1 auto; text-align: center; }
+            .brian-film { scroll-margin-top: 13rem; }
         }
     </style>
 </head>
@@ -360,6 +435,41 @@
                     <div class="quote">
                         "Wir sind nicht Beobachter der Realität. Wir sind Manifestationen des Feldes – Ausstülpungen der Hintergrundenergie."
                     </div>
+
+                    <section class="brian-film" id="brian-film" aria-labelledby="brian-film-title">
+                        <h3 id="brian-film-title">BRIAN – der Film</h3>
+                        <p class="film-meta">Version 21 · 49:43 Minuten · Full HD</p>
+                        <div class="film-languages" role="group" aria-label="Filmsprache wählen">
+                            <button type="button" class="film-language" data-film-language="de" aria-pressed="true">Deutsch</button>
+                            <button type="button" class="film-language" data-film-language="en" aria-pressed="false" lang="en">English</button>
+                            <button type="button" class="film-language" data-film-language="zh" aria-pressed="false">Mandarin / <span lang="zh">中文</span></button>
+                        </div>
+                        <div class="film-stage">
+                        <video id="brian-film-player" class="film-player" controls playsinline preload="none"
+                            poster="assets/brian-v21/poster.webp"
+                            src="https://github.com/fmpueschel-ctrl/martin-field/releases/download/brian-v21/BRIAN_V21_Deutsch_1080p.mp4"
+                            aria-label="BRIAN – Film auf Deutsch" aria-describedby="brian-film-status brian-film-note">
+                            <track kind="subtitles" src="assets/brian-v21/de-de.vtt" srclang="de" label="Deutsch">
+                            <track kind="subtitles" src="assets/brian-v21/de-zh.vtt" srclang="zh" label="中文">
+                            Dein Browser unterstützt diesen Videoplayer nicht. Nutze bitte einen der direkten MP4-Links darunter.
+                        </video>
+                        <button type="button" class="film-start" id="brian-film-start" aria-label="BRIAN auf Deutsch starten" hidden>
+                            <img src="assets/brian-v21/poster.webp" alt="" width="1920" height="1080">
+                            <span>Film starten</span>
+                        </button>
+                        </div>
+                        <p id="brian-film-status" class="film-status" role="status" aria-live="polite">Deutsch ausgewählt. Mit Play starten.</p>
+                        <p id="brian-film-note" class="film-note">Start erst mit Play. Die vollständige Fassung hat je Sprache etwa 535 MB; besonders unterwegs auf das Datenvolumen achten. Untertitel lassen sich im Player einschalten.</p>
+                        <details class="film-links">
+                            <summary>MP4-Dateien direkt öffnen oder herunterladen</summary>
+                            <ul>
+                                <li><a href="https://github.com/fmpueschel-ctrl/martin-field/releases/download/brian-v21/BRIAN_V21_Deutsch_1080p.mp4">Deutsch – MP4, 536 MB</a></li>
+                                <li><a href="https://github.com/fmpueschel-ctrl/martin-field/releases/download/brian-v21/BRIAN_V21_English_1080p.mp4" lang="en">English – MP4, 533 MB</a></li>
+                                <li><a href="https://github.com/fmpueschel-ctrl/martin-field/releases/download/brian-v21/BRIAN_V21_Mandarin_1080p.mp4">Mandarin / <span lang="zh">中文</span> – MP4, 535 MB</a></li>
+                            </ul>
+                        </details>
+                        <noscript><p class="film-note">Ohne JavaScript spielt der Player die deutsche Fassung. English und Mandarin sind über die direkten MP4-Links verfügbar.</p></noscript>
+                    </section>
                     
                     <div class="download-section">
                         <a href="BRIAN.pdf" class="btn btn-pdf" download>📄 PDF Download (Deutsch)</a>
@@ -468,6 +578,6 @@
             <a href="emergence-log.html">Multi-AI</a>
         </p>
     </footer>
+    <script src="assets/js/brian-film.js" defer></script>
 </body>
 </html>
-

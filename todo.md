@@ -148,3 +148,14 @@
   - [x] Support external links
 - [ ] Create ZIP backup after checkpoint
 
+
+## BRIAN-Filme V21 (27. Dezember 2026)
+
+- [x] Drei finale MP4-Dateien vom Eigentümer erhalten und technische Metadaten geprüft.
+- [x] Originalfilme vollständig und mit passenden Prüfsummen als Assets eines nicht öffentlichen Release-Entwurfs gesichert, nicht in der Git-Historie.
+- [x] Nativen Player mit Sprachwahl lokal unmittelbar beim BRIAN-Text integriert; PDFs erhalten.
+- [x] Vorschaubild und vorhandene Untertitel für Browser bereitgestellt.
+- [x] Sprachwechsel, mobile Darstellung, Fehlerfall und tatsächliche Wiedergabe aller drei Originalfilme lokal im Browser geprüft; neun Tests erfolgreich.
+- [x] Konkrete Desktop-/Handy-Einbindung gezeigt und am 27. Dezember 2026 mit „Ja, so veröffentlichen“ freigegeben.
+- [x] Film-Release veröffentlicht; anonyme HTTP-206-Teilabrufe, tatsächliche öffentliche Wiedergabe und Vorspulen aller drei Originalfilme erfolgreich geprüft.
+- [ ] Nach Freigabe veröffentlichen und öffentliche Video-/Seiten-Erreichbarkeit prüfen.
