@@ -480,6 +480,47 @@
                 </div>
             </div>
             
+            <!-- Rica und Rico: Kapitel 6, Fassung 8 -->
+            <div class="work-card">
+                <div class="work-header gradient-blue-cyan"></div>
+                <div class="work-content">
+                    <h2 class="work-title">Rica und Rico</h2>
+                    <p class="work-subtitle">Die kleinen Raumfahrer</p>
+                    <p class="work-description">Kapitel 6 der Filmreihe, verfügbar auf Deutsch und Englisch.</p>
+
+                    <section class="brian-film" id="rica-rico-kapitel6" aria-labelledby="rica-rico-title">
+                        <h3 id="rica-rico-title">Rica und Rico – Kapitel 6</h3>
+                        <p class="film-meta">Fassung 8 · 09:56 Minuten · Full HD</p>
+                        <div class="film-languages" role="group" aria-label="Sprache von Rica und Rico wählen">
+                            <button type="button" class="film-language" data-rica-language="de" aria-pressed="true">Deutsch</button>
+                            <button type="button" class="film-language" data-rica-language="en" aria-pressed="false" lang="en">English</button>
+                        </div>
+                        <div class="film-stage">
+                            <video id="rica-rico-player" class="film-player" controls playsinline preload="none"
+                                poster="assets/rica-rico-kapitel6-f8/kapitel6-f8.jpg"
+                                src="https://github.com/fmpueschel-ctrl/martin-field/releases/download/rica-rico-kapitel6-fassung8/Rica_und_Rico_Kapitel6_Fassung_8_Deutsch.mp4"
+                                aria-label="Rica und Rico – Kapitel 6 auf Deutsch" aria-describedby="rica-rico-status rica-rico-note">
+                                Dein Browser unterstützt diesen Videoplayer nicht. Nutze bitte einen der direkten MP4-Links darunter.
+                            </video>
+                            <button type="button" class="film-start" id="rica-rico-start" aria-label="Rica und Rico, Kapitel 6 auf Deutsch starten" hidden>
+                                <img src="assets/rica-rico-kapitel6-f8/kapitel6-f8.jpg" alt="" width="1920" height="1080" loading="lazy">
+                                <span>Kapitel starten</span>
+                            </button>
+                        </div>
+                        <p id="rica-rico-status" class="film-status" role="status" aria-live="polite">Deutsch ausgewählt. Mit Play starten.</p>
+                        <p id="rica-rico-note" class="film-note">Start erst mit Play. Je Sprachfassung etwa 463–466 MB; besonders unterwegs auf das Datenvolumen achten. Die gelieferten Originaldateien enthalten keine separat zuschaltbaren Untertitel.</p>
+                        <details class="film-links">
+                            <summary>MP4-Dateien direkt öffnen oder herunterladen</summary>
+                            <ul>
+                                <li><a href="https://github.com/fmpueschel-ctrl/martin-field/releases/download/rica-rico-kapitel6-fassung8/Rica_und_Rico_Kapitel6_Fassung_8_Deutsch.mp4">Deutsch – MP4, 463 MB</a></li>
+                                <li><a href="https://github.com/fmpueschel-ctrl/martin-field/releases/download/rica-rico-kapitel6-fassung8/Rica_und_Rico_Kapitel6_Fassung_8_Englisch.mp4" lang="en">English – MP4, 466 MB</a></li>
+                            </ul>
+                        </details>
+                        <noscript><p class="film-note">Ohne JavaScript spielt der Player die deutsche Fassung. English ist über den direkten MP4-Link verfügbar.</p></noscript>
+                    </section>
+                </div>
+            </div>
+
             <!-- Work 3: TRI-MONY -->
             <div class="work-card">
                 <div class="work-header gradient-green"></div>
@@ -580,5 +621,6 @@
         </p>
     </footer>
     <script src="assets/js/brian-film.js?v=v21.2" defer></script>
+    <script src="assets/js/rica-rico-film.js?v=k6-f8" defer></script>
 </body>
 </html>

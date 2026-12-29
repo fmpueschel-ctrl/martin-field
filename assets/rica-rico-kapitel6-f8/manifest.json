@@ -1,0 +1,41 @@
+{
+  "work": "Rica und Rico",
+  "chapter": 6,
+  "edition": 8,
+  "version_basis": "Supplied filenames and author designation",
+  "release": "rica-rico-kapitel6-fassung8",
+  "films": {
+    "de": {
+      "file": "Rica_und_Rico_Kapitel6_Fassung_8_Deutsch.mp4",
+      "bytes": 463225165,
+      "sha256": "8d87879b70f966cac5f74c86d0e4abac06f528e12f08c447542fcf996d56a9d3",
+      "duration_seconds": 596.04,
+      "duration_display": "09:56",
+      "width": 1920,
+      "height": 1080,
+      "frame_rate": "25/1",
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "audio_channels": 2,
+      "faststart": true,
+      "subtitle_streams": 0,
+      "chapters": 0
+    },
+    "en": {
+      "file": "Rica_und_Rico_Kapitel6_Fassung_8_Englisch.mp4",
+      "bytes": 465825743,
+      "sha256": "67041098602129cd187674f039886fc20b5461be51fc8ca24318d5d7e3828c8e",
+      "duration_seconds": 596.04,
+      "duration_display": "09:56",
+      "width": 1920,
+      "height": 1080,
+      "frame_rate": "25/1",
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "audio_channels": 2,
+      "faststart": true,
+      "subtitle_streams": 0,
+      "chapters": 0
+    }
+  }
+}

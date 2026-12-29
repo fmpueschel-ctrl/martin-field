@@ -20,3 +20,11 @@ Vorschaubild, Untertitel, Kapitel und Manifest stammen aus dem geprüften V21.2-
 ## Prüfungen
 
 HTML-Struktur und Links, drei korrekte Quellen, keine Autoplay-/Vorabladeanforderung, Sprachwechsel, Fehlerfall, Lautstärke und Vollbild prüfen. Lokale Wiedergabe und öffentliche HTTP-Range-Antworten getrennt verifizieren. V21.2-Prüfung umfasst außerdem vollständige öffentliche Datei-Prüfsummen, bewahrte Filmspuren und Kapitel sowie beide Szenenübergänge und Untertitel bei 46:22 auf Desktop und Smartphone-Emulation. Veröffentlichte Wiedergabe nicht aus einem erfolgreichen lokalen Test ableiten.
+
+## Rica und Rico – Kapitel 6, Fassung 8
+
+Zusätzliche Werk-Karte unmittelbar nach BRIAN auf `philosophy.html`, stabiler Anker `#rica-rico-kapitel6`. Bestehende Karten- und Playergestaltung wiederverwenden, keine neue Website-Struktur. Eigener nativer HTML5-Player mit Deutsch und Englisch. Das separate Modul `assets/js/rica-rico-film.js` arbeitet ausschließlich innerhalb der neuen Sektion und verwendet `data-rica-language`, damit das unveränderte BRIAN-Modul mit `data-film-language` nicht beeinflusst wird.
+
+Die zwei unveränderten MP4-Originale werden im separaten Release `rica-rico-kapitel6-fassung8` unter ihren gelieferten Dateinamen gespeichert. Release zuerst als Entwurf anlegen und Dateien hochladen; erst nach erfolgreicher Medienprüfung veröffentlichen. Ein aus dem Originalfilm entnommenes JPEG-Vorschaubild und ein kleines Metadatenmanifest liegen unter `assets/rica-rico-kapitel6-f8/`. Keine Zusatzuntertitel oder Kapitelmarken erfinden, keine MP4s in die Git-Historie aufnehmen. GitHub Pages und Domain bleiben unverändert; die verfügbare Webdev-Bindung betrifft ausschließlich die getrennte Chat-App und wird nicht für diese Hauptwebsite umkonfiguriert.
+
+Rica-und-Rico-Tests prüfen reale Wiedergabe, pausierten Sprachwechsel mit Positionsübernahme, unabhängige BRIAN-Bedienung, Tastatur, Fehlerfall/Downloadlinks und mobile Breite. Die bestehende BRIAN-Regression erneut laufen lassen. Öffentliche Release-Dateien anonym vollständig herunterladen und gegen die Upload-SHA-256 vergleichen; echte öffentliche Chromium-Wiedergabe von Deutsch und Englisch auf Desktop und Smartphone-Emulation prüfen. Keine Safari- oder physische Smartphone-Prüfung behaupten.

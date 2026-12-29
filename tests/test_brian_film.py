@@ -196,7 +196,7 @@ class BrianFilmTests(unittest.TestCase):
             page = context.new_page()
             page.goto(self.origin + '/philosophy.html#brian-film')
             self.assertEqual(page.locator('#brian-film-player').get_attribute('src'), RELEASE + FILES['de'])
-            self.assertIn('Ohne JavaScript', page.locator('noscript').inner_text())
+            self.assertIn('Ohne JavaScript', page.locator('#brian-film noscript').inner_text())
             self.assertEqual(page.locator('#brian-film .film-links a').count(), 3)
         finally:
             context.close()
