@@ -48,7 +48,13 @@ Die lokale Vorschau prüfte alle drei Sprachen: wortgetreue Website-Titelzeile, 
 
 ## Öffentliche Abnahme
 
-Die öffentliche Abnahme erfolgt nach der Veröffentlichung mit vollständigen anonymen SHA-256-Downloads, HTTP-Range-Anfragen und tatsächlicher Chromium-Wiedergabe auf Desktop und Smartphone-Emulation. Der abgeschlossene Bericht wird hier nach erfolgreicher Prüfung ergänzt. Keine physische Smartphone- oder Safari-Prüfung und keine vollständige subjektive Sichtung aller 50 Filmminuten behaupten.
+Die Aktualisierung ist veröffentlicht und öffentlich geprüft. Alle drei vollständigen anonymen MP4-Downloads entsprechen den mitgelieferten Bytegrößen und SHA-256-Prüfsummen; HTTP-206-Bereichsanfragen funktionieren. Die öffentliche HTML-Seite, das JavaScript, alle acht neuen Web-Assets und die erhaltenen chinesischen Zusatzuntertitel wurden bytegleich geprüft. Alle drei BRIAN-PDFs bleiben erreichbar.
+
+Alle sechs Sprach-/Gerätekombinationen (Deutsch, Englisch, Mandarin auf Desktop und Pixel-7-Smartphone-Emulation) bestanden die tatsächliche öffentliche Chromium-Wiedergabe: neue Website-Titelzeile, Anfangs- und Endtitel einschließlich Ausblendungen bei normaler Geschwindigkeit, beide früher korrigierten Szenen, zwölf Kapitel und aktive Untertitel bei 46:22. Die chinesische Zusatzoption beim deutschen Film lädt weiterhin. Keine JavaScript- oder Medienfehler festgestellt; Rica-und-Rico-Quelle bleibt beim BRIAN-Sprachwechsel unverändert.
+
+Die sechs öffentlich aufgenommenen Anfangs-/Endtitelbilder und die mobile Darstellung wurden visuell kontrolliert. Keine physische Smartphone- oder Safari-Prüfung und keine vollständige subjektive Sichtung aller 50 Filmminuten behaupten.
+
+Maschinenlesbare Resultate: `brian-v21-3-public-verification.json` und `brian-v21-3-assets-verification.json` in diesem Dokumentationsordner. Die unabhängigen privaten Medienvergleichs- und Update-Arbeitsdateien bleiben außerhalb des Repositorys.
 
 ## Unveränderte Inhalte und Sicherung
 

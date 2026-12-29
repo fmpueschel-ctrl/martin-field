@@ -1,0 +1,72 @@
+{
+  "pass": true,
+  "files": [
+    {
+      "path": "philosophy.html",
+      "status": 200,
+      "sha256": "8376b7011f70460006c6352ec6f9a3c79e44fe04720ad0180f4ccfdb11cc49ab",
+      "pass": true
+    },
+    {
+      "path": "assets/js/brian-film.js",
+      "status": 200,
+      "sha256": "833ee95b02424ba8f79ac85f90255330d798c380cfdb84fea4d45ca8abf719c6",
+      "pass": true
+    },
+    {
+      "path": "assets/brian-v21-3/BRIAN_V21_de.vtt",
+      "status": 200,
+      "sha256": "35096257124b9b881db2521dc7fe2cb85e25d63691df149901d59ee45af16b14",
+      "pass": true
+    },
+    {
+      "path": "assets/brian-v21-3/BRIAN_V21_de_chapters.vtt",
+      "status": 200,
+      "sha256": "baf23cf3d368806e778f4bdcbc409c3afb158b1d8a532fa7fdfdcef6fc96fcc5",
+      "pass": true
+    },
+    {
+      "path": "assets/brian-v21-3/BRIAN_V21_en.vtt",
+      "status": 200,
+      "sha256": "4bb58d35d64949a97ded79ded108810701b2cb480a3379253ae94fa55adfd05a",
+      "pass": true
+    },
+    {
+      "path": "assets/brian-v21-3/BRIAN_V21_en_chapters.vtt",
+      "status": 200,
+      "sha256": "de0e2f51e0c4c06f2736f870229c74921daf27a80915889bbe420bb56faea103",
+      "pass": true
+    },
+    {
+      "path": "assets/brian-v21-3/BRIAN_V21_zh-Hans.vtt",
+      "status": 200,
+      "sha256": "45cf09615d5c960d2b8bec1f603fe8d20b012107f8a9718cfbcd855794732afc",
+      "pass": true
+    },
+    {
+      "path": "assets/brian-v21-3/BRIAN_V21_zh-Hans_chapters.vtt",
+      "status": 200,
+      "sha256": "a8650695c722c24724a1c6b92657f008c913fc5a2ce9554120d439598904d0b9",
+      "pass": true
+    },
+    {
+      "path": "assets/brian-v21-3/brian-v21-3.json",
+      "status": 200,
+      "sha256": "c0fa4cbde81d6216a85b79f1015196730b7419e0f88ba30849fff1a612265e77",
+      "pass": true
+    },
+    {
+      "path": "assets/brian-v21-3/brian-v21.jpg",
+      "status": 200,
+      "sha256": "40146ed182752c8705fdff4450bd70fc0634a205353ff64b1cd4649176e2cb7c",
+      "pass": true
+    },
+    {
+      "path": "assets/brian-v21/de-zh.vtt",
+      "status": 200,
+      "sha256": "93c2a2bbc4abfa29a96c70b1dabf823e46361b5f88a91a8dd271272b91432bfb",
+      "pass": true
+    }
+  ],
+  "pdf_head_status": 200
+}

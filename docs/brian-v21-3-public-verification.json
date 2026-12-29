@@ -1,0 +1,346 @@
+{
+  "version": "V21.3",
+  "pass": true,
+  "range_checks": [
+    {
+      "file": "BRIAN_V21_3_Deutsch_1080p.mp4",
+      "status": 206,
+      "content_type": "application/octet-stream",
+      "content_range": "bytes 0-1023/547795786",
+      "received_bytes": 1024
+    },
+    {
+      "file": "BRIAN_V21_3_English_1080p.mp4",
+      "status": 206,
+      "content_type": "application/octet-stream",
+      "content_range": "bytes 0-1023/542259550",
+      "received_bytes": 1024
+    },
+    {
+      "file": "BRIAN_V21_3_Mandarin_1080p.mp4",
+      "status": 206,
+      "content_type": "application/octet-stream",
+      "content_range": "bytes 0-1023/542401450",
+      "received_bytes": 1024
+    }
+  ],
+  "downloads": [
+    {
+      "file": "BRIAN_V21_3_Deutsch_1080p.mp4",
+      "bytes": 547795786,
+      "sha256": "c603aef891a0cf52c04f84b39f91f8c1a5c956fc0277980ea9ce738d896c0876",
+      "pass": true
+    },
+    {
+      "file": "BRIAN_V21_3_English_1080p.mp4",
+      "bytes": 542259550,
+      "sha256": "b0a4cb4f7597a952362259352eaa5ba056be99d71c0bb2636ba8fae9f89f9a10",
+      "pass": true
+    },
+    {
+      "file": "BRIAN_V21_3_Mandarin_1080p.mp4",
+      "bytes": 542401450,
+      "sha256": "be846ca059951252aa95f69c054dd5540f79143f1cf4544552a5fb8c7585a976",
+      "pass": true
+    }
+  ],
+  "playback": [
+    {
+      "width": 1920,
+      "duration": 2983.4,
+      "frames": 12,
+      "error": null,
+      "language": "de",
+      "mode": "desktop",
+      "website_title": "Eine größtmögliche Evolution der Menschheit.",
+      "chapters": 12,
+      "opening-title": {
+        "time": 26.235253,
+        "frames": 292,
+        "dropped": 0,
+        "error": null,
+        "width": 1920,
+        "height": 1080,
+        "audioDecoded": true
+      },
+      "closing-title": {
+        "time": 2971.104326,
+        "frames": 690,
+        "dropped": 0,
+        "error": null,
+        "width": 1920,
+        "height": 1080,
+        "audioDecoded": true
+      },
+      "bicycle": {
+        "time": 568.81427,
+        "frames": 1200,
+        "dropped": 0,
+        "error": null,
+        "width": 1920,
+        "height": 1080,
+        "audioDecoded": true
+      },
+      "lennard": {
+        "time": 935.216538,
+        "frames": 1594,
+        "dropped": 0,
+        "error": null,
+        "width": 1920,
+        "height": 1080,
+        "audioDecoded": true
+      },
+      "subtitle_46_22": [
+        "Gold würde dann nicht fließen.\nEs würde atmen."
+      ],
+      "extra_chinese_subtitle_cues": 763
+    },
+    {
+      "width": 1920,
+      "duration": 2983.4,
+      "frames": 19,
+      "error": null,
+      "language": "en",
+      "mode": "desktop",
+      "website_title": "An Ultimate Evolution of Humanity.",
+      "chapters": 12,
+      "opening-title": {
+        "time": 26.259462,
+        "frames": 300,
+        "dropped": 0,
+        "error": null,
+        "width": 1920,
+        "height": 1080,
+        "audioDecoded": true
+      },
+      "closing-title": {
+        "time": 2971.104462,
+        "frames": 697,
+        "dropped": 0,
+        "error": null,
+        "width": 1920,
+        "height": 1080,
+        "audioDecoded": true
+      },
+      "bicycle": {
+        "time": 568.818903,
+        "frames": 1207,
+        "dropped": 0,
+        "error": null,
+        "width": 1920,
+        "height": 1080,
+        "audioDecoded": true
+      },
+      "lennard": {
+        "time": 935.216531,
+        "frames": 1601,
+        "dropped": 0,
+        "error": null,
+        "width": 1920,
+        "height": 1080,
+        "audioDecoded": true
+      },
+      "subtitle_46_22": [
+        "Gold would not flow. It would breathe."
+      ]
+    },
+    {
+      "width": 1920,
+      "duration": 2983.4,
+      "frames": 27,
+      "error": null,
+      "language": "zh",
+      "mode": "desktop",
+      "website_title": "人类的一种终极进化",
+      "chapters": 12,
+      "opening-title": {
+        "time": 26.243501,
+        "frames": 311,
+        "dropped": 0,
+        "error": null,
+        "width": 1920,
+        "height": 1080,
+        "audioDecoded": true
+      },
+      "closing-title": {
+        "time": 2971.106091,
+        "frames": 709,
+        "dropped": 0,
+        "error": null,
+        "width": 1920,
+        "height": 1080,
+        "audioDecoded": true
+      },
+      "bicycle": {
+        "time": 568.810622,
+        "frames": 1219,
+        "dropped": 0,
+        "error": null,
+        "width": 1920,
+        "height": 1080,
+        "audioDecoded": true
+      },
+      "lennard": {
+        "time": 935.214587,
+        "frames": 1613,
+        "dropped": 0,
+        "error": null,
+        "width": 1920,
+        "height": 1080,
+        "audioDecoded": true
+      },
+      "subtitle_46_22": [
+        "金色就不会流淌。它会呼吸。"
+      ]
+    },
+    {
+      "width": 1920,
+      "duration": 2983.4,
+      "frames": 13,
+      "error": null,
+      "language": "de",
+      "mode": "smartphone-emulated",
+      "website_title": "Eine größtmögliche Evolution der Menschheit.",
+      "chapters": 12,
+      "opening-title": {
+        "time": 26.249267,
+        "frames": 294,
+        "dropped": 0,
+        "error": null,
+        "width": 1920,
+        "height": 1080,
+        "audioDecoded": true
+      },
+      "closing-title": {
+        "time": 2971.097269,
+        "frames": 691,
+        "dropped": 0,
+        "error": null,
+        "width": 1920,
+        "height": 1080,
+        "audioDecoded": true
+      },
+      "bicycle": {
+        "time": 568.818451,
+        "frames": 1201,
+        "dropped": 0,
+        "error": null,
+        "width": 1920,
+        "height": 1080,
+        "audioDecoded": true
+      },
+      "lennard": {
+        "time": 935.218261,
+        "frames": 1595,
+        "dropped": 0,
+        "error": null,
+        "width": 1920,
+        "height": 1080,
+        "audioDecoded": true
+      },
+      "subtitle_46_22": [
+        "Gold würde dann nicht fließen.\nEs würde atmen."
+      ],
+      "extra_chinese_subtitle_cues": 763
+    },
+    {
+      "width": 1920,
+      "duration": 2983.4,
+      "frames": 26,
+      "error": null,
+      "language": "en",
+      "mode": "smartphone-emulated",
+      "website_title": "An Ultimate Evolution of Humanity.",
+      "chapters": 12,
+      "opening-title": {
+        "time": 26.244269,
+        "frames": 306,
+        "dropped": 0,
+        "error": null,
+        "width": 1920,
+        "height": 1080,
+        "audioDecoded": true
+      },
+      "closing-title": {
+        "time": 2971.102974,
+        "frames": 703,
+        "dropped": 0,
+        "error": null,
+        "width": 1920,
+        "height": 1080,
+        "audioDecoded": true
+      },
+      "bicycle": {
+        "time": 568.807807,
+        "frames": 1213,
+        "dropped": 0,
+        "error": null,
+        "width": 1920,
+        "height": 1080,
+        "audioDecoded": true
+      },
+      "lennard": {
+        "time": 935.212416,
+        "frames": 1607,
+        "dropped": 0,
+        "error": null,
+        "width": 1920,
+        "height": 1080,
+        "audioDecoded": true
+      },
+      "subtitle_46_22": [
+        "Gold would not flow. It would breathe."
+      ]
+    },
+    {
+      "width": 1920,
+      "duration": 2983.4,
+      "frames": 31,
+      "error": null,
+      "language": "zh",
+      "mode": "smartphone-emulated",
+      "website_title": "人类的一种终极进化",
+      "chapters": 12,
+      "opening-title": {
+        "time": 26.243004,
+        "frames": 316,
+        "dropped": 0,
+        "error": null,
+        "width": 1920,
+        "height": 1080,
+        "audioDecoded": true
+      },
+      "closing-title": {
+        "time": 2971.101177,
+        "frames": 713,
+        "dropped": 0,
+        "error": null,
+        "width": 1920,
+        "height": 1080,
+        "audioDecoded": true
+      },
+      "bicycle": {
+        "time": 568.814391,
+        "frames": 1223,
+        "dropped": 0,
+        "error": null,
+        "width": 1920,
+        "height": 1080,
+        "audioDecoded": true
+      },
+      "lennard": {
+        "time": 935.218997,
+        "frames": 1617,
+        "dropped": 0,
+        "error": null,
+        "width": 1920,
+        "height": 1080,
+        "audioDecoded": true
+      },
+      "subtitle_46_22": [
+        "金色就不会流淌。它会呼吸。"
+      ]
+    }
+  ],
+  "website": "https://martin-field.org/philosophy.html?brian-check=1798575454436154964#brian-film"
+}
