@@ -3,15 +3,17 @@
 
     const player = document.getElementById('brian-film-player');
     const status = document.getElementById('brian-film-status');
+    const titleLine = document.getElementById('brian-film-subtitle');
     const buttons = Array.from(document.querySelectorAll('[data-film-language]'));
     const start = document.getElementById('brian-film-start');
     if (!player || !status || !buttons.length) return;
 
-    const release = 'https://github.com/fmpueschel-ctrl/martin-field/releases/download/brian-v21-2/';
+    const release = 'https://github.com/fmpueschel-ctrl/martin-field/releases/download/brian-v21-3/';
     const films = {
         de: {
+            subtitle: 'Eine größtmögliche Evolution der Menschheit.',
             label: 'Deutsch',
-            file: 'BRIAN_V21_2_Deutsch_1080p.mp4',
+            file: 'BRIAN_V21_3_Deutsch_1080p.mp4',
             tracks: [
                 { file: 'BRIAN_V21_de.vtt', language: 'de', label: 'Deutsch' },
                 { file: 'BRIAN_V21_de_chapters.vtt', language: 'de', label: 'Kapitel', kind: 'chapters' },
@@ -19,16 +21,18 @@
             ]
         },
         en: {
+            subtitle: 'An Ultimate Evolution of Humanity.',
             label: 'English',
-            file: 'BRIAN_V21_2_English_1080p.mp4',
+            file: 'BRIAN_V21_3_English_1080p.mp4',
             tracks: [
                 { file: 'BRIAN_V21_en.vtt', language: 'en', label: 'English' },
                 { file: 'BRIAN_V21_en_chapters.vtt', language: 'en', label: 'Chapters', kind: 'chapters' }
             ]
         },
         zh: {
+            subtitle: '人类的一种终极进化',
             label: 'Mandarin / 中文',
-            file: 'BRIAN_V21_2_Mandarin_1080p.mp4',
+            file: 'BRIAN_V21_3_Mandarin_1080p.mp4',
             tracks: [
                 { file: 'BRIAN_V21_zh-Hans.vtt', language: 'zh-Hans', label: '简体中文' },
                 { file: 'BRIAN_V21_zh-Hans_chapters.vtt', language: 'zh-Hans', label: '章节', kind: 'chapters' }
@@ -84,6 +88,10 @@
             selected = language;
             pendingTime = Number.isFinite(position) ? position : 0;
             const film = films[language];
+            if (titleLine) {
+                titleLine.lang = language === 'zh' ? 'zh-Hans' : language;
+                titleLine.textContent = film.subtitle;
+            }
 
             if (start) {
                 start.hidden = false;
@@ -97,7 +105,7 @@
                 track.kind = subtitle.kind || 'subtitles';
                 track.src = subtitle.file === 'de-zh.vtt'
                     ? 'assets/brian-v21/de-zh.vtt'
-                    : `assets/brian-v21-2/${subtitle.file}`;
+                    : `assets/brian-v21-3/${subtitle.file}`;
                 track.srclang = subtitle.language;
                 track.label = subtitle.label;
                 player.appendChild(track);

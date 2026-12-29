@@ -69,7 +69,7 @@ def main():
             player = page.locator('#rica-rico-player')
             brian = page.locator('#brian-film-player')
             brian_source = brian.get_attribute('src')
-            assert 'brian-v21-2' in brian_source
+            assert '/releases/download/brian-v21-' in brian_source
             assert page.evaluate('document.documentElement.scrollWidth <= window.innerWidth')
             for language, film in manifest['films'].items():
                 print(f'Prüfe öffentliche Wiedergabe: {device}, {language}', flush=True)

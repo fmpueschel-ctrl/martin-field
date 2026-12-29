@@ -1,6 +1,10 @@
 # BRIAN – Film und Sicherung
 
-## Aktueller Stand: V21.2
+## Aktueller Stand: V21.3
+
+Am 29. Dezember 2026 wird BRIAN gemäß dem ausdrücklich freigegebenen Paket auf V21.3 aktualisiert. Neue Anfangs- und Endtitel sowie die sprachabhängige Titelzeile auf der Website; die mitgelieferten VTT-Dateien liegen unter `assets/brian-v21-3/`. Das neue Film-Release heißt `brian-v21-3`, der JavaScript-Cache-Schlüssel `?v=v21.3`. V21.2 bleibt unverändert im Release `brian-v21-2` und als private lokale Rückfallkopie erhalten. Details und abschließende Prüfergebnisse stehen in `brian-v21-3.md`. Rica und Rico und die übrigen Inhalte bleiben unverändert.
+
+## Historischer Prüfstand und Rückfallversion: V21.2
 
 Seit 27. Dezember 2026 ist V21.2 in Deutsch, Englisch und Mandarin auf der bestehenden Hauptwebsite veröffentlicht. Die Filme liegen im Release `brian-v21-2`; V21 bleibt unverändert im Release `brian-v21` als Rückfallmöglichkeit erhalten. Die neuen Web-Assets liegen unter `assets/brian-v21-2/`, das Player-Skript verwendet `?v=v21.2`. Andere Website-Inhalte, PDFs, Gestaltung und Chat-App wurden nicht geändert.
 
@@ -44,4 +48,4 @@ Neue Filmversionen unter neuem Release-Tag speichern und alle Quellen im HTML, J
 
 `python3 tests/test_brian_film.py` prüft die statische Einbindung und Browserinteraktionen mit Playwright. Für einen echten lokalen Wiedergabetest kann `BRIAN_MEDIA_DIR=/home/ubuntu/upload` gesetzt werden; damit werden die lokalen MP4-Originale statt externer Downloads verwendet. Die Tests veröffentlichen nichts und benötigen keine GitHub-Zugangsdaten. Playwright und ein Chromium-Browser müssen installiert sein.
 
-`python3 tests/check_brian_public.py` prüft die anonyme öffentliche Website, die MP4-Teilabrufe und echte Wiedergabe samt Vorspulen. Mit `--local` wird nur die Website lokal geladen; die Filmdateien kommen trotzdem aus dem öffentlichen Release. Es werden keine Filme veröffentlicht oder geändert. Die Browserprüfung verwendet wegen der Sandbox-Netzwerk-CA `ignore_https_errors=True`; Python prüft die Video-HTTPS-Abrufe mit seiner Zertifikatsprüfung.
+`python3 tests/check_brian_public.py` prüft die anonyme öffentliche Website, die MP4-Teilabrufe und echte Wiedergabe samt Vorspulen. Mit `--local` und `BRIAN_MEDIA_DIR` werden die tatsächlichen lokalen V21.3-Originale über einen Range-fähigen Testserver geladen, ohne einen bereits veröffentlichten Release vorauszusetzen. `--titles` prüft die neuen Anfangs- und Endtitel samt Ausblendungen bei normaler Wiedergabe; `--scenes` prüft zusätzlich beide korrigierten Szenen auf Desktop und Smartphone-Emulation. `--downloads` lädt die drei öffentlichen MP4s vollständig und anonym und prüft ihre SHA-256. Die Tests veröffentlichen oder ändern keine Filme.

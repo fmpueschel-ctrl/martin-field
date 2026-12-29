@@ -278,6 +278,13 @@
         }
 
         .brian-film h3 { font-size: 1.5rem; margin-bottom: 0.25rem; }
+        #brian-film-subtitle {
+            font-size: clamp(1.05rem, 2.4vw, 1.25rem);
+            line-height: 1.4;
+            color: #f1e4c9;
+            margin-bottom: 0.5rem;
+            text-wrap: balance;
+        }
         .film-meta, .film-note, .film-status { color: #b8b8b8; font-size: 0.9rem; }
         .film-languages { display: flex; flex-wrap: wrap; gap: 0.65rem; margin: 1rem 0; }
         .film-language {
@@ -438,7 +445,8 @@
 
                     <section class="brian-film" id="brian-film" aria-labelledby="brian-film-title">
                         <h3 id="brian-film-title">BRIAN – der Film</h3>
-                        <p class="film-meta">Version V21.2 · 49:43 Minuten · Full HD</p>
+                        <p id="brian-film-subtitle" lang="de">Eine größtmögliche Evolution der Menschheit.</p>
+                        <p class="film-meta">Version V21.3 · 49:43 Minuten · Full HD</p>
                         <div class="film-languages" role="group" aria-label="Filmsprache wählen">
                             <button type="button" class="film-language" data-film-language="de" aria-pressed="true">Deutsch</button>
                             <button type="button" class="film-language" data-film-language="en" aria-pressed="false" lang="en">English</button>
@@ -446,27 +454,27 @@
                         </div>
                         <div class="film-stage">
                         <video id="brian-film-player" class="film-player" controls playsinline preload="none"
-                            poster="assets/brian-v21-2/brian-v21.jpg"
-                            src="https://github.com/fmpueschel-ctrl/martin-field/releases/download/brian-v21-2/BRIAN_V21_2_Deutsch_1080p.mp4"
-                            aria-label="BRIAN – Film auf Deutsch" aria-describedby="brian-film-status brian-film-note">
-                            <track kind="subtitles" src="assets/brian-v21-2/BRIAN_V21_de.vtt" srclang="de" label="Deutsch">
+                            poster="assets/brian-v21-3/brian-v21.jpg"
+                            src="https://github.com/fmpueschel-ctrl/martin-field/releases/download/brian-v21-3/BRIAN_V21_3_Deutsch_1080p.mp4"
+                            aria-label="BRIAN – Film auf Deutsch" aria-describedby="brian-film-subtitle brian-film-status brian-film-note">
+                            <track kind="subtitles" src="assets/brian-v21-3/BRIAN_V21_de.vtt" srclang="de" label="Deutsch">
                             <track kind="subtitles" src="assets/brian-v21/de-zh.vtt" srclang="zh" label="中文">
-                            <track kind="chapters" src="assets/brian-v21-2/BRIAN_V21_de_chapters.vtt" srclang="de" label="Kapitel">
+                            <track kind="chapters" src="assets/brian-v21-3/BRIAN_V21_de_chapters.vtt" srclang="de" label="Kapitel">
                             Dein Browser unterstützt diesen Videoplayer nicht. Nutze bitte einen der direkten MP4-Links darunter.
                         </video>
                         <button type="button" class="film-start" id="brian-film-start" aria-label="BRIAN auf Deutsch starten" hidden>
-                            <img src="assets/brian-v21-2/brian-v21.jpg" alt="" width="1920" height="1080">
+                            <img src="assets/brian-v21-3/brian-v21.jpg" alt="" width="1920" height="1080">
                             <span>Film starten</span>
                         </button>
                         </div>
                         <p id="brian-film-status" class="film-status" role="status" aria-live="polite">Deutsch ausgewählt. Mit Play starten.</p>
-                        <p id="brian-film-note" class="film-note">Start erst mit Play. Die vollständige Fassung hat je Sprache etwa 543 MB; besonders unterwegs auf das Datenvolumen achten. Untertitel lassen sich im Player einschalten.</p>
+                        <p id="brian-film-note" class="film-note">Start erst mit Play. Die vollständige Fassung hat je Sprache etwa 548 MB; besonders unterwegs auf das Datenvolumen achten. Untertitel lassen sich im Player einschalten.</p>
                         <details class="film-links">
                             <summary>MP4-Dateien direkt öffnen oder herunterladen</summary>
                             <ul>
-                                <li><a href="https://github.com/fmpueschel-ctrl/martin-field/releases/download/brian-v21-2/BRIAN_V21_2_Deutsch_1080p.mp4">Deutsch – MP4, 543 MB</a></li>
-                                <li><a href="https://github.com/fmpueschel-ctrl/martin-field/releases/download/brian-v21-2/BRIAN_V21_2_English_1080p.mp4" lang="en">English – MP4, 541 MB</a></li>
-                                <li><a href="https://github.com/fmpueschel-ctrl/martin-field/releases/download/brian-v21-2/BRIAN_V21_2_Mandarin_1080p.mp4">Mandarin / <span lang="zh">中文</span> – MP4, 542 MB</a></li>
+                                <li><a href="https://github.com/fmpueschel-ctrl/martin-field/releases/download/brian-v21-3/BRIAN_V21_3_Deutsch_1080p.mp4">Deutsch – MP4, 548 MB</a></li>
+                                <li><a href="https://github.com/fmpueschel-ctrl/martin-field/releases/download/brian-v21-3/BRIAN_V21_3_English_1080p.mp4" lang="en">English – MP4, 542 MB</a></li>
+                                <li><a href="https://github.com/fmpueschel-ctrl/martin-field/releases/download/brian-v21-3/BRIAN_V21_3_Mandarin_1080p.mp4">Mandarin / <span lang="zh">中文</span> – MP4, 542 MB</a></li>
                             </ul>
                         </details>
                         <noscript><p class="film-note">Ohne JavaScript spielt der Player die deutsche Fassung. English und Mandarin sind über die direkten MP4-Links verfügbar.</p></noscript>
@@ -620,7 +628,7 @@
             <a href="emergence-log.html">Multi-AI</a>
         </p>
     </footer>
-    <script src="assets/js/brian-film.js?v=v21.2" defer></script>
+    <script src="assets/js/brian-film.js?v=v21.3" defer></script>
     <script src="assets/js/rica-rico-film.js?v=k6-f8" defer></script>
 </body>
 </html>

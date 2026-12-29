@@ -1,0 +1,270 @@
+{
+  "film": "BRIAN",
+  "author": "Frank Martin Pueschel",
+  "version": "V21.3",
+  "site": "https://martin-field.org/",
+  "durationSeconds": 2983.4,
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 25,
+    "frames": 74585,
+    "codec": "H.264"
+  },
+  "audio": {
+    "codec": "AAC",
+    "channels": 2,
+    "sampleRate": 48000
+  },
+  "versions": [
+    {
+      "key": "de",
+      "version": "V21.3",
+      "title": "BRIAN · Eine größtmögliche Evolution der Menschheit. · Kinofassung V21.3",
+      "file": "BRIAN_V21_3_Deutsch_1080p.mp4",
+      "mime": "video/mp4",
+      "audio": "Deutsch",
+      "audioLang": "de",
+      "subtitles": [
+        {
+          "label": "Deutsch",
+          "lang": "de",
+          "src": "BRIAN_V21_de.vtt",
+          "default": false,
+          "count": 763
+        }
+      ],
+      "chapterFile": "BRIAN_V21_de_chapters.vtt",
+      "chapters": [
+        {
+          "start": 0.0,
+          "end": 165.0,
+          "title": "Der Sonnenaufgang"
+        },
+        {
+          "start": 165.0,
+          "end": 606.08,
+          "title": "Rückblick"
+        },
+        {
+          "start": 606.08,
+          "end": 1003.72,
+          "title": "Heute"
+        },
+        {
+          "start": 1003.72,
+          "end": 1107.72,
+          "title": "Die Medibots"
+        },
+        {
+          "start": 1107.72,
+          "end": 1327.64,
+          "title": "Zehn Jahre später"
+        },
+        {
+          "start": 1327.64,
+          "end": 1426.88,
+          "title": "Der Koppler"
+        },
+        {
+          "start": 1426.88,
+          "end": 1964.96,
+          "title": "Lennards Erwachen"
+        },
+        {
+          "start": 1964.96,
+          "end": 2340.36,
+          "title": "Die Versammlung"
+        },
+        {
+          "start": 2340.36,
+          "end": 2677.64,
+          "title": "Die Erkenntnis"
+        },
+        {
+          "start": 2677.64,
+          "end": 2813.4,
+          "title": "Die Vielheit in Einheit"
+        },
+        {
+          "start": 2813.4,
+          "end": 2951.4,
+          "title": "Jenseits der Quelle"
+        },
+        {
+          "start": 2951.4,
+          "end": 2983.4,
+          "title": "BRIAN"
+        }
+      ],
+      "bytes": 547795786,
+      "sha256": "c603aef891a0cf52c04f84b39f91f8c1a5c956fc0277980ea9ce738d896c0876"
+    },
+    {
+      "key": "en",
+      "version": "V21.3",
+      "title": "BRIAN · An Ultimate Evolution of Humanity. · V21.3",
+      "file": "BRIAN_V21_3_English_1080p.mp4",
+      "mime": "video/mp4",
+      "audio": "English",
+      "audioLang": "en",
+      "subtitles": [
+        {
+          "label": "English",
+          "lang": "en",
+          "src": "BRIAN_V21_en.vtt",
+          "default": false,
+          "count": 747
+        }
+      ],
+      "chapterFile": "BRIAN_V21_en_chapters.vtt",
+      "chapters": [
+        {
+          "start": 0.0,
+          "end": 165.0,
+          "title": "Sunrise"
+        },
+        {
+          "start": 165.0,
+          "end": 606.08,
+          "title": "Retrospective"
+        },
+        {
+          "start": 606.08,
+          "end": 1003.72,
+          "title": "Today"
+        },
+        {
+          "start": 1003.72,
+          "end": 1107.72,
+          "title": "The Medibots"
+        },
+        {
+          "start": 1107.72,
+          "end": 1327.64,
+          "title": "Ten Years Later"
+        },
+        {
+          "start": 1327.64,
+          "end": 1426.88,
+          "title": "The Coupler"
+        },
+        {
+          "start": 1426.88,
+          "end": 1964.96,
+          "title": "Lennard’s Awakening"
+        },
+        {
+          "start": 1964.96,
+          "end": 2340.36,
+          "title": "The Assembly"
+        },
+        {
+          "start": 2340.36,
+          "end": 2677.64,
+          "title": "The Realization"
+        },
+        {
+          "start": 2677.64,
+          "end": 2813.4,
+          "title": "The Many as One"
+        },
+        {
+          "start": 2813.4,
+          "end": 2951.4,
+          "title": "Beyond the Source"
+        },
+        {
+          "start": 2951.4,
+          "end": 2983.4,
+          "title": "BRIAN"
+        }
+      ],
+      "bytes": 542259550,
+      "sha256": "b0a4cb4f7597a952362259352eaa5ba056be99d71c0bb2636ba8fae9f89f9a10"
+    },
+    {
+      "key": "zh-Hans",
+      "version": "V21.3",
+      "title": "BRIAN · 人类的一种终极进化 · 普通话 · V21.3",
+      "file": "BRIAN_V21_3_Mandarin_1080p.mp4",
+      "mime": "video/mp4",
+      "audio": "普通话",
+      "audioLang": "zh-CN",
+      "subtitles": [
+        {
+          "label": "简体中文",
+          "lang": "zh-Hans",
+          "src": "BRIAN_V21_zh-Hans.vtt",
+          "default": false,
+          "count": 763
+        }
+      ],
+      "chapterFile": "BRIAN_V21_zh-Hans_chapters.vtt",
+      "chapters": [
+        {
+          "start": 0.0,
+          "end": 165.0,
+          "title": "日出"
+        },
+        {
+          "start": 165.0,
+          "end": 606.08,
+          "title": "回溯"
+        },
+        {
+          "start": 606.08,
+          "end": 1003.72,
+          "title": "今日"
+        },
+        {
+          "start": 1003.72,
+          "end": 1107.72,
+          "title": "医疗机器人"
+        },
+        {
+          "start": 1107.72,
+          "end": 1327.64,
+          "title": "十年后"
+        },
+        {
+          "start": 1327.64,
+          "end": 1426.88,
+          "title": "耦合器"
+        },
+        {
+          "start": 1426.88,
+          "end": 1964.96,
+          "title": "伦纳德的苏醒"
+        },
+        {
+          "start": 1964.96,
+          "end": 2340.36,
+          "title": "聚集"
+        },
+        {
+          "start": 2340.36,
+          "end": 2677.64,
+          "title": "领悟"
+        },
+        {
+          "start": 2677.64,
+          "end": 2813.4,
+          "title": "统一中的多样性"
+        },
+        {
+          "start": 2813.4,
+          "end": 2951.4,
+          "title": "源头之外"
+        },
+        {
+          "start": 2951.4,
+          "end": 2983.4,
+          "title": "BRIAN"
+        }
+      ],
+      "bytes": 542401450,
+      "sha256": "be846ca059951252aa95f69c054dd5540f79143f1cf4544552a5fb8c7585a976"
+    }
+  ]
+}

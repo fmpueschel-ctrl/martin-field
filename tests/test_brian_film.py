@@ -1,4 +1,4 @@
-"""BRIAN V21.2 regression tests. Run: python3 tests/test_brian_film.py
+"""BRIAN V21.3 regression tests. Run: python3 tests/test_brian_film.py
 
 Install test tools once: pip install playwright && python3 -m playwright install chromium
 Optional actual-media tests: BRIAN_MEDIA_DIR=/path/to/original/videos python3 tests/test_brian_film.py
@@ -19,11 +19,16 @@ from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parents[1]
 MEDIA = Path(os.environ['BRIAN_MEDIA_DIR']).resolve() if os.environ.get('BRIAN_MEDIA_DIR') else None
-RELEASE = 'https://github.com/fmpueschel-ctrl/martin-field/releases/download/brian-v21-2/'
+RELEASE = 'https://github.com/fmpueschel-ctrl/martin-field/releases/download/brian-v21-3/'
+TITLES = {
+    'de': ('de', 'Eine größtmögliche Evolution der Menschheit.'),
+    'en': ('en', 'An Ultimate Evolution of Humanity.'),
+    'zh': ('zh-Hans', '人类的一种终极进化'),
+}
 FILES = {
-    'de': 'BRIAN_V21_2_Deutsch_1080p.mp4',
-    'en': 'BRIAN_V21_2_English_1080p.mp4',
-    'zh': 'BRIAN_V21_2_Mandarin_1080p.mp4',
+    'de': 'BRIAN_V21_3_Deutsch_1080p.mp4',
+    'en': 'BRIAN_V21_3_English_1080p.mp4',
+    'zh': 'BRIAN_V21_3_Mandarin_1080p.mp4',
 }
 
 
@@ -158,6 +163,8 @@ class BrianFilmTests(unittest.TestCase):
         for language in ('en', 'zh', 'de'):
             self.select(language)
             self.assertEqual(self.player.get_attribute('src'), RELEASE + FILES[language])
+            line = self.page.locator('#brian-film-subtitle')
+            self.assertEqual((line.get_attribute('lang'), line.text_content()), TITLES[language])
             self.assertEqual(self.page.locator('[aria-pressed="true"][data-film-language]').count(), 1)
             self.assertEqual(self.page.locator(f'[data-film-language="{language}"]').get_attribute('aria-pressed'), 'true')
             self.assertTrue(self.player.evaluate('(video) => video.paused'))
@@ -197,6 +204,7 @@ class BrianFilmTests(unittest.TestCase):
             page.goto(self.origin + '/philosophy.html#brian-film')
             self.assertEqual(page.locator('#brian-film-player').get_attribute('src'), RELEASE + FILES['de'])
             self.assertIn('Ohne JavaScript', page.locator('#brian-film noscript').inner_text())
+            self.assertEqual(page.locator('#brian-film-subtitle').text_content(), TITLES['de'][1])
             self.assertEqual(page.locator('#brian-film .film-links a').count(), 3)
         finally:
             context.close()
@@ -207,7 +215,7 @@ class BrianFilmTests(unittest.TestCase):
         for language in ('de', 'en', 'zh'):
             self.select(language)
             self.page.locator('#brian-film-start').click()
-            self.page.wait_for_function("document.getElementById('brian-film-player').currentTime > 0.1", timeout=25000)
+            self.page.wait_for_function("(() => { const v = document.getElementById('brian-film-player'); return v.currentTime > 0.1 && v.getVideoPlaybackQuality().totalVideoFrames > 0; })()", timeout=25000)
             metadata = self.player.evaluate('(video) => ({width: video.videoWidth, duration: video.duration, error: video.error?.code, frames: video.getVideoPlaybackQuality().totalVideoFrames})')
             self.assertEqual(metadata['width'], 1920)
             self.assertAlmostEqual(metadata['duration'], 2983.4, places=1)
