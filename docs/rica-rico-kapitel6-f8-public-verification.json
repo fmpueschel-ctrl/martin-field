@@ -1,0 +1,91 @@
+{
+  "downloads": [
+    {
+      "file": "Rica_und_Rico_Kapitel6_Fassung_8_Deutsch.mp4",
+      "bytes": 463225165,
+      "sha256": "8d87879b70f966cac5f74c86d0e4abac06f528e12f08c447542fcf996d56a9d3",
+      "content_type": "application/octet-stream",
+      "download_status": 200,
+      "range_status": 206,
+      "content_range": "bytes 0-1023/463225165",
+      "pass": true
+    },
+    {
+      "file": "Rica_und_Rico_Kapitel6_Fassung_8_Englisch.mp4",
+      "bytes": 465825743,
+      "sha256": "67041098602129cd187674f039886fc20b5461be51fc8ca24318d5d7e3828c8e",
+      "content_type": "application/octet-stream",
+      "download_status": 200,
+      "range_status": 206,
+      "content_range": "bytes 0-1023/465825743",
+      "pass": true
+    }
+  ],
+  "playback": [
+    {
+      "device": "desktop",
+      "language": "de",
+      "metadata": {
+        "width": 1920,
+        "height": 1080,
+        "duration": 596.04,
+        "time": 1.416729,
+        "paused": false,
+        "error": null,
+        "frames": 40,
+        "hasAudio": true
+      },
+      "seek_seconds": 30,
+      "pass": true
+    },
+    {
+      "device": "desktop",
+      "language": "en",
+      "metadata": {
+        "width": 1920,
+        "height": 1080,
+        "duration": 596.04,
+        "time": 31.253827,
+        "paused": false,
+        "error": null,
+        "frames": 35,
+        "hasAudio": true
+      },
+      "seek_seconds": 30,
+      "pass": true
+    },
+    {
+      "device": "smartphone-emulation",
+      "language": "de",
+      "metadata": {
+        "width": 1920,
+        "height": 1080,
+        "duration": 596.04,
+        "time": 1.420294,
+        "paused": false,
+        "error": null,
+        "frames": 40,
+        "hasAudio": true
+      },
+      "seek_seconds": 30,
+      "pass": true
+    },
+    {
+      "device": "smartphone-emulation",
+      "language": "en",
+      "metadata": {
+        "width": 1920,
+        "height": 1080,
+        "duration": 596.04,
+        "time": 31.224276,
+        "paused": false,
+        "error": null,
+        "frames": 35,
+        "hasAudio": true
+      },
+      "seek_seconds": 30,
+      "pass": true
+    }
+  ],
+  "pass": true
+}
